@@ -1,17 +1,23 @@
-# flutter_body_health_calculator_app
+# โปรเจ็กต์ flutter_body_health_calculator_app 🏋️‍♂️💪😁
+# คำนวณค่า BMI และ BMR
 
-A new Flutter project.
+แอปพลิเคชัน คำนวณค่า **BMI** พร้อมแปรผล และคำนวณค่า **BMR**
 
-## Getting Started
+พัฒนาโดยใช้ Flutter / Dart
 
-This project is a starting point for a Flutter application.
+## Features
+- 📱 หน้า SplashScreen
+- 🏋️‍♂️ หน้า คำนวณ BMI พร้อมแปลผล
+- 💪 หน้า คำนวณ BMR
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<img width="300" alt="localhost_54500_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/78503df3-b41e-4f53-aba0-fe6aa9b43a0f" />
+&nbsp; &nbsp; &nbsp; &nbsp;
+<img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/87f8ae19-1b5a-4aaf-ad4f-79356a1c4d09" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<br><br>
+
+<img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/666f5400-4e2b-4760-ba29-39748e2e51ca" />
+&nbsp; &nbsp; &nbsp; &nbsp;
+<img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (3)" src="https://github.com/user-attachments/assets/171beab3-d996-4f71-94a0-d130ee50a75a" />
